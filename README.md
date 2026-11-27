@@ -1,5 +1,7 @@
 # First-Contact Language Builder
 
+This repository is the independent development copy for future hackathons. The Global AI Builder's Challenge submission stays at [sharmao07/first-contact-language-builder](https://github.com/sharmao07/first-contact-language-builder). Work here is not connected to that submission's Vercel deployment.
+
 Two people who do not share a language can record what they show each other and test what it might mean. The app suggests readings. A person still has to accept one, and acceptance is only a tentative interpretation. Session-verified is a separate status, and it applies only inside that session.
 
 A concept reaches session-verified after two people record matching checks on two different stimuli and two different methods, with no disagreement and at least three quarters of the responses matching. One person's matches stay a facilitator-supported observation. A verified entry can be reopened. The status is the session's own rule, not a claim that the meaning is linguistically true.
